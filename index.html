@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase Space Lab</title>
+<meta name="description" content="Interactive simulations: watch ensembles of systems move through phase space.">
+<meta property="og:title" content="Phase Space Lab">
+<meta property="og:description" content="Interactive simulations: watch ensembles of systems move through phase space.">
+<meta property="og:image" content="https://hosseintd.github.io/phase-space-lab/assets/ring.png">
+<meta property="og:url" content="https://hosseintd.github.io/phase-space-lab/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23257de0'/%3E%3Cpath d='M6 22 L14 22 L26 10 L18 10 Z' fill='%23fff' opacity='.9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="lab/lab.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#257de0"/><path d="M6 22 L14 22 L26 10 L18 10 Z" fill="#fff" opacity=".9"/></svg>
+    <h1>Phase Space Lab</h1>
+  </div>
+  <p class="tag" id="tagline">Pick a system and watch a cloud of possible states move through phase space.</p>
+  <nav class="toplinks">
+    <a href="https://github.com/hosseintd/phase-space-lab/tree/main/physics">Physics notes</a>
+    <a href="https://github.com/hosseintd/phase-space-lab">Source</a>
+  </nav>
+</header>
+
+<div class="layout">
+  <nav class="picker" id="picker" aria-label="Systems"></nav>
+
+  <main class="bench">
+    <div class="intro">
+      <h2 id="sys-title"></h2>
+      <p id="sys-blurb"></p>
+    </div>
+
+    <div class="views">
+      <figure class="card view">
+        <figcaption><span id="real-title">Real space</span><small id="real-note"></small></figcaption>
+        <canvas id="real" aria-label="Real-space view"></canvas>
+      </figure>
+      <figure class="card view">
+        <figcaption><span id="phase-title">Phase space</span><small id="phase-note"></small></figcaption>
+        <canvas id="phase" aria-label="Phase-space view"></canvas>
+      </figure>
+    </div>
+
+    <div class="card controls">
+      <button class="btn primary" id="play" type="button"></button>
+      <button class="btn" id="reset" type="button" title="Start again (R)">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.5 2.5v3.2h3.2"/></svg>Reset</button>
+      <button class="btn" id="reverse" type="button" title="Reverse every velocity (V)">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h10l-3-3"/><path d="M14 11H4l3 3"/></svg><span id="reverse-label">Reverse velocities</span></button>
+      <label class="speed">Speed <input type="range" id="speed" min="-3" max="3" step="0.25" value="0"><output id="speed-out">1×</output></label>
+      <span class="badge" id="badge"></span>
+      <span class="clock" id="clock"></span>
+    </div>
+
+    <div class="lower">
+      <section class="card params" id="params" aria-label="Settings"></section>
+      <section class="card side">
+        <h3>Readings</h3>
+        <div class="readouts" id="readouts"></div>
+        <div class="chart-wrap" id="chart-wrap">
+          <canvas id="chart" aria-label="Chart"></canvas>
+        </div>
+      </section>
+    </div>
+
+    <section class="card try">
+      <h3>Try this</h3>
+      <ol id="try"></ol>
+      <a class="more" id="physics-link" href="#">The physics behind it →</a>
+    </section>
+  </main>
+</div>
+
+<footer id="footer">Every simulation is computed in your browser. Nothing to install.</footer>
+
+<script src="lab/core.js"></script>
+<script src="lab/sys-box.js"></script>
+<script src="lab/sys-ring.js"></script>
+<script src="lab/sys-pendulum.js"></script>
+<script src="lab/sys-rotor.js"></script>
+<script src="lab/sys-ball.js"></script>
+<script src="lab/sys-disks.js"></script>
+<script src="lab/sys-kac.js"></script>
+<script src="lab/app.js"></script>
+</body>
+</html>
