@@ -50,7 +50,7 @@ This needs Google Chrome.
 
 ## Background
 
-Made for a course in statistical mechanics that follows M. Kardar, *Statistical Physics of Particles* (Cambridge University Press, 2007), chapter 3.
+Made for MSc course (by Dr.Keivan Aghababaei Samani) in statistical mechanics that follows M. Kardar, *Statistical Physics of Particles* (Cambridge University Press, 2007), chapter 3.
 
 ## Acknowledgement
 
