@@ -28,10 +28,7 @@ Unfolding links the two systems: free motion on a ring of circumference $`4Q`$, 
 ## Why it happens
 
 1. Each horizontal line of the cloud (fixed $`p`$) moves at its own speed $`p/m`$. The top edge is fastest.
-2. A vertical line $`x = x_0`$ therefore becomes the line $`x = x_0 + p\,t/m`$, whose slope in the plot is
-   ```math
-   \frac{dp}{dx} = \frac{m}{t}.
-   ```
+2. A vertical line $`x = x_0`$ therefore becomes the line $`x = x_0 + p\,t/m`$, whose slope in the plot is $`dp/dx = m/t`$.
    It gets flatter with time. This is a **shear**: each horizontal line slides sideways in proportion to its height. Its Jacobian determinant (the factor by which small areas are multiplied) is 1, so area is kept.
 3. Once the sheared set is wider than $`L`$, the part beyond $`x = L`$ re-enters at the left, and the set becomes stripes. At fixed $`p`$ the copies always cover an interval of length $`L/2`$, shifted by $`pt/m`$. At fixed $`x`$ the covered momenta form bands of width $`mL/2t`$ spaced $`mL/t`$ apart. So the stripes grow thinner and more numerous: their number across the momentum range grows like $`p_{max}\,t/(mL)`$.
 4. At long times the cloud is spread round the whole ring. With the grid cells fixed, the coarse-grained density becomes uniform in $`x`$ (the momentum distribution is unchanged), and $`\Delta S_{cg} \to k_B \ln 2`$ per copy for all three starting sets: the same entropy increase as the free (Joule) expansion of an ideal gas into twice its volume. The chart marks $`\ln 2`$.

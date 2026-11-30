@@ -27,15 +27,9 @@ The starting cloud is a filled ellipse centred at height 0.6 m with $`v = 0`$, w
 1. Flight without air drag is Hamiltonian, so it keeps area.
 2. Each impact multiplies the area of the cloud by $`e^2`$. One factor $`e`$ comes from the velocities, which are all multiplied by $`e`$.
 3. The second factor $`e`$: the copies leave the floor $`e`$ times slower, so their spread in arrival times turns into a spread in height that is $`e`$ times smaller.
-4. After $`n`$ impacts (all copies having bounced $`n`$ times)
-   ```math
-   A_n = e^{2n} A_0 .
-   ```
+4. After $`n`$ impacts (all copies having bounced $`n`$ times), $`A_n = e^{2n} A_0`$.
 5. With $`e = 1`$ the area is kept, as Liouville's theorem says. With $`e < 1`$ energy is lost, the motion is not Hamiltonian, and the area shrinks.
-6. **Zeno effect**: without drag, a ball dropped from rest at height $`h`$ bounces infinitely often but stops after the finite time
-   ```math
-   T = \sqrt{2h/g}\ \frac{1+e}{1-e}.
-   ```
+6. **Zeno effect**: without drag, a ball dropped from rest at height $`h`$ bounces infinitely often but stops after the finite time $`T = \sqrt{2h/g}\,(1+e)/(1-e)`$.
 7. Air drag also shrinks the area, during the flights. The page shows the no-drag line $`e^{2n}`$ only when $`k = 0`$.
 8. The outline has 160 points, and its area is found with the shoelace formula. While some outline points have hit the floor and others have not, the outline is torn at the floor and its area means nothing. The lab then shows the last clean value, marked "(held)".
 

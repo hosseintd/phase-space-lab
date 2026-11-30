@@ -20,11 +20,8 @@ The balls are the particles of one single system, not an ensemble of copies.
 
 ## Why it happens
 
-1. **The guess.** Assume that the colour of a ball arriving at an edge is independent of whether that edge is marked. (This is the analogue of Boltzmann's molecular chaos, the *Stosszahlansatz*.) Then $`N_{blue}(t+1) = (1-\mu)N_{blue}(t) + \mu N_{orange}(t)`$, and similarly for orange, so
-   ```math
-   \Delta(t+1) = (1-2\mu)\,\Delta(t) \quad\Rightarrow\quad \Delta(t) = (1-2\mu)^t\,\Delta(0),
-   ```
-   a steady decay to zero: an "H-theorem" for the ring.
+1. **The guess.** Assume that the colour of a ball arriving at an edge is independent of whether that edge is marked. (This is the analogue of Boltzmann's molecular chaos, the *Stosszahlansatz*.) Then $`N_{blue}(t+1) = (1-\mu)N_{blue}(t) + \mu N_{orange}(t)`$, and similarly for orange, so $`\Delta(t+1) = (1-2\mu)\,\Delta(t)`$ and therefore $`\Delta(t) = (1-2\mu)^t\,\Delta(0)`$:
+   a steady decay to zero, an "H-theorem" for the ring.
 2. **The exact facts.** The dynamics is deterministic and reversible: moving every ball anticlockwise undoes it. After $`N`$ steps every ball has passed every marker exactly once, so its colour has flipped $`M`$ times. If $`M`$ is even the ring is back at its start; if $`M`$ is odd every colour is reversed ($`\Delta = -1`$). After $`2N`$ steps it is always back.
 3. So the guess cannot be exactly right. It fails because the markers are fixed: a ball's colour remembers which markers it has passed, so colour and markers become correlated.
 4. Kac showed that, averaged over random layouts of the markers, $`(1-2\mu)^t`$ is exact for $`t < N`$ (when each edge is marked independently with probability $`\mu`$). For one large ring the actual curve stays close to it, with deviations of order $`1/\sqrt N`$, until the recurrence.

@@ -30,18 +30,12 @@ A starting set you draw keeps only the copies that cannot leave the plotted wind
 ## Why it happens
 
 1. Each copy keeps its energy, so it stays on its own energy curve.
-2. The period depends on the amplitude $`\theta_{max}`$:
-   ```math
-   T = \frac{4}{\omega_0} K\!\left(\sin\frac{\theta_{max}}{2}\right), \qquad K(k) = \int_0^{\pi/2}\frac{d\phi}{\sqrt{1-k^2\sin^2\phi}} .
-   ```
+2. The period depends on the amplitude $`\theta_{max}`$: $`T = (4/\omega_0)\, K(\sin(\theta_{max}/2))`$, where $`K(k) = \int_0^{\pi/2} d\phi\,/\sqrt{1-k^2\sin^2\phi}`$ is the complete elliptic integral of the first kind.
    For small swings $`T \approx T_0\,(1 + \theta_{max}^2/16)`$, and $`T \to \infty`$ at the separatrix.
 3. Swinging copies with more energy therefore lag behind (colour shows energy, blue low to red high: blue copies run ahead of red ones). The cloud is sheared along the energy curves and winds into a thin spiral. Its area stays the same. Above the separatrix it is the other way round: copies that go over the top complete a turn faster the more energy they have.
 4. At long times the coarse-grained density spreads evenly along the band of energies the cloud covers: it becomes a function of the energy alone, which is stationary. This is the picture behind Kardar's statement that equilibrium densities depend on the coordinates only through $`H`$ and other conserved quantities (§3.2).
 5. In the **across the separatrix** set, part of the cloud swings and part goes over the top. The fraction going over the top never changes, because each copy keeps its energy.
-6. In the **linearised** pendulum every copy has the same period $`2\pi`$. The motion is a rigid rotation of the phase plane,
-   ```math
-   \theta(t) = \theta_0\cos t + p_0\sin t, \qquad p(t) = -\theta_0\sin t + p_0\cos t,
-   ```
+6. In the **linearised** pendulum every copy has the same period $`2\pi`$. The motion is a rigid rotation of the phase plane, $`\theta(t) = \theta_0\cos t + p_0\sin t`$ and $`p(t) = -\theta_0\sin t + p_0\cos t`$,
    so the cloud turns without changing shape and is back where it started after every period. There is no winding.
 
 ## Things to try

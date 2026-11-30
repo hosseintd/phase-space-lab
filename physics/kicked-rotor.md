@@ -22,10 +22,7 @@ Momentum is shown modulo $`2\pi`$: the map does not change if $`p \to p + 2\pi`$
 
 ## Why it happens
 
-1. One kick keeps area. The Jacobian matrix (how a small displacement changes in one kick) is
-   ```math
-   \begin{pmatrix}1+K\cos\theta & 1\\ K\cos\theta & 1\end{pmatrix},
-   ```
+1. One kick keeps area. The Jacobian matrix (how a small displacement changes in one kick) is $`\begin{pmatrix}1+K\cos\theta & 1\\ K\cos\theta & 1\end{pmatrix}`$,
    and its determinant is exactly 1.
 2. For $`K = 0`$ there are no kicks: a free rotor, which seen once per kick is the [Ring](ring.md) again.
 3. For small $`K`$ most orbits lie on smooth curves. The point $`(\pi, 0)`$ is a stable fixed point for $`0 < K < 4`$, surrounded by an **island** of regular orbits.
